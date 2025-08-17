@@ -1,0 +1,23 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.36227.6
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "3OLIDTS-ErnestoVazquez-02py-IA", "3OLIDTS-ErnestoVazquez-02py-IA\3OLIDTS-ErnestoVazquez-02py-IA.pyproj", "{69162F0F-1D41-418B-AC2C-1903199ED86E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{69162F0F-1D41-418B-AC2C-1903199ED86E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{69162F0F-1D41-418B-AC2C-1903199ED86E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {46C089DF-2425-45EA-B308-1656B146271B}
+	EndGlobalSection
+EndGlobal
